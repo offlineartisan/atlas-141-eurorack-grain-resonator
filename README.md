@@ -1,10 +1,16 @@
 # atlas-141-eurorack-grain-resonator
 
-Eurorack-style grain resonator that records its own output and re-grains it back in a feedback loop
+**Grain return** · Excite two resonators with live grains.
+
+![Atlas 141 Grain return CLAP editor with Pitch, Feedback, Damping and Comb controls](docs/screenshot.png)
+
+[More in Glitch and rhythm](https://github.com/offlineartisan/gedk-atlas#glitch-and-rhythm) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [scopalaffairs/eurorack-grain-resonator](https://github.com/scopalaffairs/eurorack-grain-resonator) (Apache-2.0) as a real-time stereo CLAP plugin (Sampler / MIDI / Utility) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Eurorack-style grain resonator that records its own output and re-grains it back in a feedback loop
 
 ## Download (Linux & macOS CLAP)
 
