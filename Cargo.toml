@@ -1,6 +1,6 @@
 [package]
 name = "atlas-141-eurorack-grain-resonator"
-version = "0.5.0"
+version = "0.5.1"
 edition = "2024"
 license = "MIT"
 description = "Eurorack-style grain resonator that records its own output and re-grains it back in a feedback loop"
